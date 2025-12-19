@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <span class="menu-icon" id="menuIcon">☰</span>
+
+            <div class="nav-links" id="navLinks">
+                <a data-tab="intro">Intro</a>
+                <a data-tab="skill">Skill</a>
+                <a data-tab="project">Project</a>
+                <a data-tab="certificate">Certificate</a> <!-- NEW -->
+                <a data-tab="contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- background blur -->
+    <div class="overlay" id="overlay"></div>
+
+
+
+    <div class="tab" id="intro">
+        <div class="container">
+            <div class="avatar">
+                <img src="images/man_image-removebg-preview.png" alt="">
+            </div>
+            <div class="content">
+                <div class="name">
+                    Rampratap
+                </div>
+                <div class="job">
+                    I'm
+                    <span class="text-gradient">
+                        Developer
+                    </span>
+                </div>
+                <div class="des">
+                    A dedicated Computer Science student and MERN Stack Developer. Proficient in building dynamic web
+                    applications with a passion for learning, innovating, and collaborating on impactful projects to
+                    drive meaningful change in the tech landscape.
+                    <br>
+                    <a class="text-gradient" data-tab="skill">
+                        See My Skills
+                    </a>
+
+                    <a href="./images/my_resume (4).pdf" download="My_CV.pdf" class="download-button">Download CV</a>
+                </div>
+                <i class="fa-solid fa-quote-right"></i>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- <div class="tab" id="experience"></div> -->
+
+    <div class="tab" id="skill">
+        <div class="container">
+            <div class="list">
+                <div class="item">
+                    <i class="fa-solid fa-c"></i>
+                    <div class="name">C++</div>
+                    <div class="des">
+                        C++ enthusiast, crafting high-performance, scalable applications with clean and efficient code.
+                    </div>
+                </div>
+                <div class="item">
+                    <i class="fa-brands fa-java"></i>
+                    <div class="name">Java</div>
+                    <div class="des">
+                        Java enthusiast, building efficient, scalable applications with elegant code.
+                    </div>
+                </div>
+
+                <div class="item">
+                    <i class="fa-brands fa-html5"></i>
+                    <div class="name">HTML5</div>
+                    <div class="des">
+                        HTML5 is the latest web language, enhancing multimedia, graphics, and responsive web design.
+                    </div>
+                </div>
+
+                <div class="item">
+                    <i class="fa-brands fa-css"></i>
+                    <div class="name">CSS</div>
+                    <div class="des">
+                        CSS styles web pages, enhancing layout, design, and responsiveness for visually appealing user
+                        experiences.
+                    </div>
+                </div>
+
+                <div class="item">
+                    <i class="fa-brands fa-js"></i>
+                    <div class="name">JavaScript</div>
+                    <div class="des">JavaScript makes web pages interactive, enabling dynamic content and enhanced user
+                        experiences. Lorem ipsum dolor sit amet.
+                    </div>
+                </div>
+
+                <div class="item">
+                    <i class="fa-brands fa-react"></i>
+                    <div class="name">React</div>
+                    <div class="des">
+                        React is a JavaScript library for building fast, interactive user interfaces.
+                    </div>
+                </div>
+
+
+                <div class="item">
+                    <svg class="svg" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50"
+                        fill="#CA3EA7" viewBox="0 0 50 50">
+                        <path
+                            d="M 5 4 A 1.0001 1.0001 0 0 0 4 5 L 4 45 A 1.0001 1.0001 0 0 0 5 46 L 45 46 A 1.0001 1.0001 0 0 0 46 45 L 46 5 A 1.0001 1.0001 0 0 0 45 4 L 5 4 z M 6 6 L 44 6 L 44 44 L 6 44 L 6 6 z M 15 23 L 15 26.445312 L 20 26.445312 L 20 42 L 24 42 L 24 26.445312 L 29 26.445312 L 29 23 L 15 23 z M 36.691406 23.009766 C 33.576782 22.997369 30.017578 23.941219 30.017578 28.324219 C 30.017578 34.054219 37.738281 34.055625 37.738281 36.640625 C 37.738281 36.885625 37.842187 38.666016 35.117188 38.666016 C 32.392187 38.666016 30.121094 36.953125 30.121094 36.953125 L 30.121094 41.111328 C 30.121094 41.111328 42.001953 44.954062 42.001953 36.289062 C 42.000953 30.664063 34.208984 30.945391 34.208984 28.150391 C 34.208984 27.067391 34.978375 26.054687 37.109375 26.054688 C 39.240375 26.054688 41.126953 27.3125 41.126953 27.3125 L 41.267578 23.607422 C 41.267578 23.607422 39.113892 23.019408 36.691406 23.009766 z">
+                        </path>
+                    </svg>
+                    <div class="name">Type Script</div>
+                    <div class="des">
+                        Type Script is same as a JavaScript for building fast, interactive user interfaces.
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+
+    <div class="tab" id="project">
+        <div class="container">
+            <div class="list">
+                <div class="item">
+                    <a href="https://github.com/Rampratap4780">
+                        <img src="./images/project3.png" alt="">
+                        <div class="index">#1</div>
+                        <div class="name">cryptocurrency tracker</div>
+                        <div class="des">
+                            Developed a real-time cryptocurrency tracker that displays live prices, market trends, and
+                            percentage changes using public APIs, with a responsive and user-friendly interface.
+                        </div>
+                        <div class="author">
+                            <div class="job">
+                                FullStack
+                            </div>
+                            <div class="time">
+                                2025/01/12
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="https://github.com/Rampratap4780">
+                        <img src="./images/project2.png" alt="">
+                        <div class="index">#2</div>
+                        <div class="name">Ai trip planner</div>
+                        <div class="des">
+                            Built an AI-powered trip planner that generates personalized travel itineraries based on
+                            user preferences, budget, and duration, providing optimized routes and activity
+                            recommendations.
+                        </div>
+                        <div class="author">
+                            <div class="job">
+                                FullStack
+                            </div>
+                            <div class="time">
+                                2025/02/14
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="https://github.com/Rampratap4780">
+                        <img src="./images/project4.png" alt="">
+                        <div class="index">#3</div>
+                        <div class="name">Swiggy Clone</div>
+                        <div class="des">
+                            Developed a Swiggy-inspired food delivery web application featuring restaurant listings,
+                            menu browsing, cart management, and a responsive user interface with real-time order flow
+                            simulation.
+                        </div>
+                        <div class="author">
+                            <div class="job">
+                                FullStack
+                            </div>
+                            <div class="time">
+                                2025/03/16
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+
+
+                <div class="item">
+                    <a href="https://github.com/Rampratap4780">
+                        <img src="./images/Screenshot 2025-01-18 194840.png" alt="">
+                        <div class="index">#4</div>
+                        <div class="name">Creative Corner</div>
+                        <div class="des">
+                            Welcome to my blog! Dive into insightful tech trends, coding tutorials, and innovative ideas
+                            for
+                            developers and tech enthusiasts.
+                        </div>
+                        <div class="author">
+                            <div class="job">
+                                FullStack
+                            </div>
+                            <div class="time">
+                                2025/05/20
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+
+                <div class="item">
+                    <a href="https://github.com/Rampratap4780">
+                        <img src="./images/marvel.jpeg" alt="">
+                        <div class="index">#5</div>
+                        <div class="name">Marvel Clone</div>
+                        <div class="des">
+                            Explore the Marvel universe with our dynamic, interactive clone for fans worldwide.
+                        </div>
+                        <div class="author">
+                            <div class="job">
+                                FullStack
+                            </div>
+                            <div class="time">
+                                2025/07/24
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+
+                <div class="item">
+
+                    <a href="https://github.com/Rampratap4780">
+                        <img src="./images/project5.png" alt="">
+                        <div class="index">#6</div>
+                        <div class="name">Spider Man theam Portfolio</div>
+                        <div class="des">
+                            Designed a Spider-Man–themed personal portfolio with dynamic animations, bold red-blue
+                            styling, and interactive sections to showcase projects, skills, and achievements in a
+                            creative superhero-inspired layout.
+                        </div>
+                        <div class="author">
+                            <div class="job">
+                                FullStack
+                            </div>
+                            <div class="time">
+                                2025/09/28
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+
+                        </div>
+                    </a>
+
+                </div>
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="tab" id="certificate">
+    <div class="container">
+        <h1 class="title text-gradient">Certificates</h1>
+
+        <div class="cert-list">
+            <div class="cert-item">
+                <img src="./images/wipro.jpg" alt="Certificate">
+                <h3>Full Stack Java Development</h3>
+                <p>Issued by Wipro· 2025</p>
+            </div>
+
+            <div class="cert-item">
+                <img src="./images/infosys.jpg" alt="Certificate">
+                <h3>Java certificate</h3>
+                <p>Issued by infosys · 2024</p>
+            </div>
+
+            <div class="cert-item">
+                <img src="./images/cyber.jpg" alt="Certificate">
+                <h3>Cybersecurity Certificate</h3>
+                <p>Issued by Cisco · 2025</p>
+            </div>
+
+            <div class="cert-item">
+                <img src="./images/cnna.jpg" alt="Certificate">
+                <h3>CCNA Certificate</h3>
+                <p>Issued by Cisco · 2025</p>
+            </div>
+
+            <div class="cert-item">
+                <img src="./images/html.jpg" alt="Certificate">
+                <h3>HTML Certificate</h3>
+                <p>Issued by infosys · 2024</p>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+
+    <div class="tab" id="contact">
+        <div class="container">
+            <div class="thank text-gradient">
+                Thank You!
+            </div>
+            <div class="des">
+                Thank you for visiting my portfolio! Your interest and support mean a lot to me. I am dedicated to
+                continually improving and sharing my projects and ideas with the world. Feel free to explore, and don't
+                hesitate to reach out if you have any questions or feedback. Together, we can achieve great things!
+                <br>
+                <a class="text-gradient" data-tab="intro">See My Intro</a>
+            </div>
+            <div class="list">
+                <div class="item">
+                    <i class="fa-solid fa-phone"></i>
+                    +84123XXX
+                </div>
+
+                <div class="item">
+                    <i class="fa-solid fa-envelope"></i>
+                    Ram404780@gamil.com
+                </div>
+
+                <div class="item">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="https://in.linkedin.com/in/rampratap-singh-rajpoot-aab9b72a5">Linkdin</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
